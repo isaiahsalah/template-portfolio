@@ -1,4 +1,3 @@
-import { Separator } from "./components/ui/separator"
 import Contact from "./sections/Contact"
 import Experience from "./sections/Experience"
 import Footer from "./sections/Footer"

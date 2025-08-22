@@ -1,6 +1,5 @@
 import { Button } from '@/components/ui/button';
-import React from 'react'
-import { GitBranch, TypeIcon, HammerIcon, Check, CheckCheck } from 'lucide-react';
+import { GitBranch, TypeIcon, HammerIcon, CheckCheck } from 'lucide-react';
 
 
 const skills = [

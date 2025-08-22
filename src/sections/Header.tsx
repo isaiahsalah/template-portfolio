@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Code, CodeSquare, Menu, SquareDashed, SquareDashedBottomCode } from "lucide-react";
+import { Menu, SquareDashedBottomCode } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 

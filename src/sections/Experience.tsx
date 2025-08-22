@@ -11,7 +11,7 @@
 
 
 
-import React, { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 
 // Ejemplo de datos de experiencia laboral
